@@ -1,0 +1,1 @@
+Pearson correlation analysis was conducted to evaluate multicollinearity among features. Variables with absolute correlation coefficient greater than 0.85 were removed to reduce redundancy. After feature selection, logistic regression was applied to construct a diabetes prediction model. The model achieved an AUC of 0.83 under 5-fold cross-validation.
